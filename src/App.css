@@ -1,3 +1,26 @@
+.navbar {
+  padding: 20px 0;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu a {
+  color: var(--text-h);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar-menu a:hover {
+  color: var(--accent);
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
